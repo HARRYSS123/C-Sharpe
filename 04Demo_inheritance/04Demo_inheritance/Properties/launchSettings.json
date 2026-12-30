@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "04Demo_inheritance": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

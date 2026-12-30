@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../07Demo_OOP/07Demo_OOP.csproj" />
+  <Project Path="../08Demo_Logger/08Demo_Logger.csproj" />
+  <Project Path="06Demo_OOP.csproj" />
+</Solution>

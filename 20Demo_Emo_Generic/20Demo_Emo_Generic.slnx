@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="../21Demo_generic/21Demo_generic.csproj" />
+  <Project Path="../22Demo_FileINOP/22Demo_FileINOP.csproj" />
+  <Project Path="../23Demo_FileIOBN/23Demo_FileIOBN.csproj" Id="c028eb09-9a1a-4b74-b555-58ffc642bb10" />
+  <Project Path="../24Demo_XMLSerilaizable/24Demo_XMLSerilaizable.csproj" Id="3fcf2ab0-d7b6-4133-aa7e-09993cda9878" />
+  <Project Path="../25Demo_CmathLib/25Demo_CmathLib.csproj" Id="a61a8bf8-636a-4cf4-9631-aaed7d25ff05" />
+  <Project Path="../26Demo_Reflection/26Demo_Reflection.csproj" Id="416c69bf-2247-4e71-95b0-009799074456" />
+  <Project Path="../29Demo_CompanyAttributeLib/29Demo_CompanyAttributeLib.csproj" Id="5a8d4720-073e-4b45-b38a-a32415a4d65d" />
+  <Project Path="../30_Demo_EmpLib/30_Demo_EmpLib.csproj" Id="a3e88416-7b06-4c1a-a57a-3392e765f2d8" />
+  <Project Path="../31Demo_CustomAttr/31Demo_CustomAttr.csproj" Id="41105790-8a87-4949-ae96-ce01ce7a964d" />
+  <Project Path="../32Demo_EmployeeLib/32Demo_EmployeeLib.csproj" Id="856b30bb-0630-4fd9-9740-1fd8afa68fc2" />
+  <Project Path="../33Demo_TableAttributeLib/33Demo_TableAttributeLib.csproj" Id="15ab075c-ba1c-43df-9604-5bb975c13ca6" />
+  <Project Path="../34Demo_MyORM/34Demo_MyORM.csproj" Id="17a95bb6-c9db-4dcf-a397-316a4e2bb3ac" />
+  <Project Path="../35DemoCSharpFeatures/35DemoCSharpFeatures.csproj" Id="099aa9d0-1eb0-4665-8dc3-57e820a8baa7" />
+  <Project Path="20Demo_Emo_Generic.csproj" />
+</Solution>

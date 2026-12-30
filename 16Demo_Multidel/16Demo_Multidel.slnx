@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../17Demo_Event/17Demo_Event.csproj" />
+  <Project Path="../19Demo_Collection/19Demo_Collection.csproj" />
+  <Project Path="16Demo_Multidel.csproj" />
+</Solution>
